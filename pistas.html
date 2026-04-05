@@ -40,7 +40,7 @@
 <div class="sec-count" id="contador">—</div>
     </div>
 
-    <button class="btn-anadir" onclick="abrirNuevaSemana()" style="margin:0 11px 10px">
+    <button class="btn-anadir" onclick="abrirNuevaSemana()">
       <div class="btn-anadir-plus">+</div>
       Añadir semana
     </button>
@@ -304,8 +304,8 @@ function editarSemana(id, numPistasActual, fechaInicio){
   // Fecha bloqueada — solo muestra, no se puede navegar
   actualizarPreviewSemana(fechaInicio);
   document.querySelectorAll('#se-fecha-wrap button').forEach(b=>b.style.display='none');
-  document.getElementById('se-mes').style.display='none';
-  document.getElementById('se-anio').style.display='none';
+  document.getElementById('se-mes-nsel').style.display='none';
+  document.getElementById('se-anio-nsel').style.display='none';
   document.getElementById('se-pistas').value = numPistasActual;
   document.getElementById('se-pistas').onchange = function(){
     const nuevo = parseInt(this.value);
@@ -359,8 +359,8 @@ function abrirNuevaSemana(){
   document.getElementById('se-titulo').textContent='Nueva semana';
   document.getElementById('se-btn-guardar').textContent='✓ Crear semana';
   document.querySelectorAll('#se-fecha-wrap button').forEach(b=>b.style.display='');
-  document.getElementById('se-mes').style.display='';
-  document.getElementById('se-anio').style.display='';
+  document.getElementById('se-mes-nsel').style.display='';
+  document.getElementById('se-anio-nsel').style.display='';
   document.getElementById('se-pistas').onchange=null;
   document.getElementById('se-aviso-reducir').style.display='none';
   document.getElementById('se-pistas').value='3';

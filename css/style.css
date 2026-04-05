@@ -400,6 +400,8 @@ nav, .nav {
   position: absolute; right: 13px; top: 50%; transform: translateY(-50%);
   font-size: 10px; color: #2563eb; pointer-events: none; font-weight: 900;
 }
+/* Cuando nselInit convierte el select, el fsel queda display:none → ocultar la flecha CSS */
+.fsel-wrap:has(.nsel-wrap)::after { display: none; }
 
 .sheet-btns { display: flex; gap: 7px; margin-top: 5px; }
 .sbtn {

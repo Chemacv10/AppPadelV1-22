@@ -223,6 +223,11 @@ function chipColor(valor, clave) {
   return _CHIP_PALETA[Math.abs(h) % _CHIP_PALETA.length];
 }
 
+// Devuelve el color de borde izquierdo para una card según valor/clave
+function cardBorderColor(valor, clave) {
+  return chipColor(valor, clave).tx;
+}
+
 function chipNivel(nivel) {
   if (!nivel) return '';
   const c = chipColor(nivel, 'niveles');
